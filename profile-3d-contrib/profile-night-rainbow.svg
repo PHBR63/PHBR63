@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
-<desc>Níveis públicos do calendário de PHBR63 consultado em 21/12/2026 (UTC). Período: 2025-12-21 a 2026-12-21. Alturas representam níveis, não contagens de contribuições.</desc>
+<desc>Níveis públicos do calendário de PHBR63 consultado em 22/12/2026 (UTC). Período: 2025-12-21 a 2026-12-22. Alturas representam níveis, não contagens de contribuições.</desc>
 <defs><linearGradient id="g"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
 <rect x="2" y="2" width="896" height="296" rx="18" fill="#0d0e16" stroke="url(#g)" stroke-width="2"/>
 <text x="30" y="40" fill="#22d3ee" font-family="Arial" font-size="21" font-weight="bold">// CIDADE DE CONTRIBUIÇÕES</text>
@@ -23,6 +23,7 @@
 <g data-date="2026-11-16" data-level="0" data-base-y="156.9" data-top-y="153.9"><path d="M698.0 153.9v3h10v-3z" fill="#1b2531" opacity=".72"/><path d="M708.0 153.9l5 -4v3l-5 4z" fill="#1b2531" opacity=".45"/><path d="M698.0 153.9l10 0 5 -4 -10 0z" fill="#1b2531"/></g>
 <g data-date="2026-09-27" data-level="0" data-base-y="158.0" data-top-y="155.0"><path d="M600.0 155.0v3h10v-3z" fill="#1b2531" opacity=".72"/><path d="M610.0 155.0l5 -4v3l-5 4z" fill="#1b2531" opacity=".45"/><path d="M600.0 155.0l10 0 5 -4 -10 0z" fill="#1b2531"/></g>
 <g data-date="2026-11-09" data-level="1" data-base-y="158.2" data-top-y="142.2"><path d="M685.0 142.2v16h10v-16z" fill="#20546a" opacity=".72"/><path d="M695.0 142.2l5 -4v16l-5 4z" fill="#20546a" opacity=".45"/><path d="M685.0 142.2l10 0 5 -4 -10 0z" fill="#20546a"/></g>
+<g data-date="2026-12-22" data-level="0" data-base-y="158.4" data-top-y="155.4"><path d="M770.0 155.4v3h10v-3z" fill="#1b2531" opacity=".72"/><path d="M780.0 155.4l5 -4v3l-5 4z" fill="#1b2531" opacity=".45"/><path d="M770.0 155.4l10 0 5 -4 -10 0z" fill="#1b2531"/></g>
 <g data-date="2026-09-20" data-level="0" data-base-y="159.3" data-top-y="156.3"><path d="M587.0 156.3v3h10v-3z" fill="#1b2531" opacity=".72"/><path d="M597.0 156.3l5 -4v3l-5 4z" fill="#1b2531" opacity=".45"/><path d="M587.0 156.3l10 0 5 -4 -10 0z" fill="#1b2531"/></g>
 <g data-date="2026-11-02" data-level="1" data-base-y="159.5" data-top-y="143.5"><path d="M672.0 143.5v16h10v-16z" fill="#20546a" opacity=".72"/><path d="M682.0 143.5l5 -4v16l-5 4z" fill="#20546a" opacity=".45"/><path d="M672.0 143.5l10 0 5 -4 -10 0z" fill="#20546a"/></g>
 <g data-date="2026-12-15" data-level="0" data-base-y="159.7" data-top-y="156.7"><path d="M757.0 156.7v3h10v-3z" fill="#1b2531" opacity=".72"/><path d="M767.0 156.7l5 -4v3l-5 4z" fill="#1b2531" opacity=".45"/><path d="M757.0 156.7l10 0 5 -4 -10 0z" fill="#1b2531"/></g>
